@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Omega-Foundry/Omega-Foundry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ω  OMEGA FOUNDRY
 
-Here are some ideas to get you started:
+**Independent software development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Research · Architecture · Engineering
+
+---
+
+*Built with precision. Designed for longevity.*
+
+</div>
+
+## About
+
+Omega Foundry focuses on thoughtfully designed software, maintainable systems, and reliable development tools.
+
+## Development philosophy
+
+| | |
+| :--- | :--- |
+| **Research** | Understand the problem before choosing a solution. |
+| **Architecture** | Build clear, maintainable foundations. |
+| **Engineering** | Prioritize reliability, verification, and deliberate iteration. |
+
+---
+
+<div align="center">
+
+**OMEGA FOUNDRY**
+
+</div>
