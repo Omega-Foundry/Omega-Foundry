@@ -1,16 +1,14 @@
 <div align="center">
 
-# Ω  OMEGA FOUNDRY
+<img src="Branding/omega_foundry_forged_with_purpose.png" alt="Omega Foundry — Forged with Purpose." width="100%">
 
 **Independent software development**
 
 Research · Architecture · Engineering
 
----
-
-*Forged with Purpose.*
-
 </div>
+
+---
 
 ## About
 
@@ -28,6 +26,6 @@ Omega Foundry focuses on thoughtfully designed software, maintainable systems, a
 
 <div align="center">
 
-**OMEGA FOUNDRY**
+**OMEGA FOUNDRY** · *Forged with Purpose.*
 
 </div>
