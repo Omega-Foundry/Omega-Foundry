@@ -8,7 +8,7 @@ Research · Architecture · Engineering
 
 ---
 
-*Built with precision. Designed for longevity.*
+*Forged with Purpose.*
 
 </div>
 
